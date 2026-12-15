@@ -1,9 +1,9 @@
-{
-  "id": "./DersAta.html",
+﻿{
+  "id": "./index.html",
   "name": "DersAta — Ders Programı, Nöbet ve Puantaj",
   "short_name": "DersAta",
   "description": "Okul haftalık ders programı, nöbet çizelgesi, vekil/devamsızlık ve aylık öğretmen puantajı uygulaması.",
-  "start_url": "./DersAta.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
