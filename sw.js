@@ -1,4 +1,4 @@
-﻿const CACHE = 'dersata-v2';
+﻿const CACHE = 'dersata-v3';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon.svg',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', './icon-180.png'];
 
