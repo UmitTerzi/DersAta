@@ -1,5 +1,5 @@
-const CACHE = 'dersata-v2';
-const CORE = ['./', './DersAta.html', './manifest.webmanifest', './icon.svg',
+﻿const CACHE = 'dersata-v2';
+const CORE = ['./', './index.html', './manifest.webmanifest', './icon.svg',
   './icon-192.png', './icon-512.png', './icon-maskable-512.png', './icon-180.png'];
 
 self.addEventListener('install', e => {
@@ -35,7 +35,7 @@ self.addEventListener('fetch', e => {
     // Sayfa önce ağdan alınır (güncellemeler hemen görünür), çevrimdışıyken önbellekten açılır.
     e.respondWith(
       fetch(req).then(store).catch(() =>
-        caches.match(req).then(r => r || caches.match('./DersAta.html') || caches.match('./')))
+        caches.match(req).then(r => r || caches.match('./index.html') || caches.match('./')))
     );
     return;
   }
